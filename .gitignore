@@ -1,0 +1,38 @@
+# Ambiente virtual
+
+.venv/
+
+# Cache Python
+
+**pycache**/
+*.pyc
+
+# VSCode
+
+.vscode/
+
+# Arquivos do sistema
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Build
+
+build/
+dist/
+
+# IDEs
+
+.idea/
+
+# Arquivos temporários
+
+*.tmp
